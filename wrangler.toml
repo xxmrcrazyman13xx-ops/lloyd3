@@ -5,6 +5,8 @@ name = "hearth-and-holly"
 compatibility_date = "2026-01-01"
 pages_build_output_dir = "dist"
 
-[[kv_namespaces]]
-binding = "CHRISTMAS_KV"
-id = "<YOUR_KV_NAMESPACE_ID>"
+# Once you create the CHRISTMAS_KV namespace in Cloudflare Dashboard,
+# uncomment the 3 lines below and replace <YOUR_KV_NAMESPACE_ID> with your real hex ID.
+# [[kv_namespaces]]
+# binding = "CHRISTMAS_KV"
+# id = "<YOUR_KV_NAMESPACE_ID>"
