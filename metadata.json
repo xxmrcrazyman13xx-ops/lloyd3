@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix 3D Cozy Christmas Gift Box",
+  "description": "An interactive 3D Christmas living room experience with customizable gifts, falling snow, festive music, and cloud syncing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
